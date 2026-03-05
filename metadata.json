@@ -1,0 +1,5 @@
+{
+  "name": "VeriSheet: AI Spreadsheet Auditor",
+  "description": "Automatically verify spreadsheet claims against their source hyperlinks using Gemini AI.",
+  "requestFramePermissions": []
+}
